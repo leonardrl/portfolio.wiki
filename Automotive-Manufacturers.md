@@ -4,7 +4,8 @@ UConnect
 
 # General Motors
 ## Platform
-myLink, IntelliLink
+OnStar, myLink, IntelliLink
+[Developer Page](https://developer.gm.com/Support/tech-faq)
 
 # Hyundai
 ## Platform
